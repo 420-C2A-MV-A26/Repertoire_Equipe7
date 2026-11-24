@@ -20,7 +20,7 @@
 
 ## 🚀 À propos du projet
 
-Expliquez ici l'objectif de votre projet, le problème qu'il résout et ce qui vous a motivé à le créer.
+https://cegepmv.github.io/420-C2A/projetweb/etapesprojet/index.html
 
 ---
 
