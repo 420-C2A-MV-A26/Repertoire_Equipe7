@@ -1,6 +1,6 @@
 # NOVACLEAN — Équipe 7
-> Site Web présentant les services et les tarifs d'une entreprise de nettoyage résidentiel et commercial à Montréal. # Repertoire_Equipe7
-> Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
+> Site Web présentant les services et les tarifs d'une entreprise de nettoyage résidentiel et commercial à Montréal. 
+
 
 ![Aperçu du projet](./images/screenshot.png)
 
